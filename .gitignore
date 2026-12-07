@@ -1,0 +1,7 @@
+ingest/.state.json
+logs/
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+tools/shots/

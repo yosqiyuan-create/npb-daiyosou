@@ -1,0 +1,20 @@
+{
+  "formatName": "npb-daiyosou-stadiums",
+  "formatVersion": 1,
+  "note": "parkFactor=得点の出やすさ(1.00=平均)。dome=true は天気を計算に入れない。cfBearing=本塁から中堅方向の方位(度,北=0,東=90,おおよそ)。windSens=風の効きやすさ。match=スポーツナビの球場表記に含まれる文字",
+  "stadiums": [
+    { "key": "koshien", "name": "甲子園", "match": ["甲子園"], "lat": 34.7213, "lon": 135.3616, "dome": false, "parkFactor": 0.92, "cfBearing": 70, "windSens": 1.0 },
+    { "key": "jingu", "name": "神宮", "match": ["神宮"], "lat": 35.6745, "lon": 139.7171, "dome": false, "parkFactor": 1.15, "cfBearing": 30, "windSens": 0.9 },
+    { "key": "yokohama", "name": "横浜", "match": ["横浜"], "lat": 35.4434, "lon": 139.6400, "dome": false, "parkFactor": 1.10, "cfBearing": 40, "windSens": 0.9 },
+    { "key": "mazda", "name": "マツダスタジアム", "match": ["マツダ"], "lat": 34.3919, "lon": 132.4846, "dome": false, "parkFactor": 1.00, "cfBearing": 15, "windSens": 0.9 },
+    { "key": "zozo", "name": "ZOZOマリン", "match": ["ZOZO", "マリン"], "lat": 35.6450, "lon": 140.0310, "dome": false, "parkFactor": 0.98, "cfBearing": 330, "windSens": 1.6 },
+    { "key": "rakuten", "name": "楽天モバイル", "match": ["楽天モバイル", "楽天生命", "宮城"], "lat": 38.2564, "lon": 140.9025, "dome": false, "parkFactor": 1.00, "cfBearing": 40, "windSens": 1.0 },
+    { "key": "hotkobe", "name": "ほっと神戸", "match": ["ほっと神戸", "神戸"], "lat": 34.6806, "lon": 135.0742, "dome": false, "parkFactor": 0.92, "cfBearing": 0, "windSens": 0.9 },
+    { "key": "tokyodome", "name": "東京ドーム", "match": ["東京ドーム"], "lat": 35.7056, "lon": 139.7519, "dome": true, "parkFactor": 1.08, "cfBearing": 0, "windSens": 0 },
+    { "key": "vantelin", "name": "バンテリンドーム", "match": ["バンテリン", "ナゴヤドーム"], "lat": 35.1859, "lon": 136.9475, "dome": true, "parkFactor": 0.82, "cfBearing": 0, "windSens": 0 },
+    { "key": "kyocera", "name": "京セラD大阪", "match": ["京セラ"], "lat": 34.6694, "lon": 135.4760, "dome": true, "parkFactor": 0.92, "cfBearing": 0, "windSens": 0 },
+    { "key": "paypay", "name": "みずほPayPay", "match": ["PayPay", "ペイペイ", "福岡ドーム"], "lat": 33.5954, "lon": 130.3622, "dome": true, "parkFactor": 0.97, "cfBearing": 0, "windSens": 0 },
+    { "key": "escon", "name": "エスコンF", "match": ["エスコン"], "lat": 42.9897, "lon": 141.5497, "dome": true, "parkFactor": 1.03, "cfBearing": 0, "windSens": 0 },
+    { "key": "belluna", "name": "ベルーナドーム", "match": ["ベルーナ", "西武ドーム"], "lat": 35.7685, "lon": 139.4206, "dome": true, "parkFactor": 0.98, "cfBearing": 0, "windSens": 0 }
+  ]
+}
